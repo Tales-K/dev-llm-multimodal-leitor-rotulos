@@ -55,3 +55,15 @@ class NotaFiscal(BaseModel):
         else:
             return None   # nada parecido com uma data (ex.: "data-nota-fiscal"): vira null e vai para revisão humana
         return f"{int(dia):02d}/{int(mes):02d}/{ano}"
+
+
+# ---------------------------------------------------------------------------
+# Encontro 4 · avaliação do RAG com um modelo como juiz
+# ---------------------------------------------------------------------------
+
+class AvaliacaoResposta(BaseModel):
+    """Veredito do juiz sobre uma resposta do RAG (src/avaliacao_rag.py)."""
+    correta: bool = Field(description="A resposta diz o mesmo que a referência")
+    fiel: bool = Field(description="Tudo que a resposta afirma está apoiado nos trechos recuperados")
+    citou: bool = Field(description="A resposta cita os trechos com números entre colchetes")
+    justificativa: str = Field(description="Uma frase explicando o veredito")

@@ -4,6 +4,8 @@ Modelo de projeto da disciplina (PUC Minas). Ele começa no Encontro 2 e cresce 
 
 **Encontro 3:** memória de conversa, streaming, PDFs, voz e as primeiras interfaces em Gradio e Streamlit (pasta `app/`), com uma prévia do Pydantic AI.
 
+**Encontro 4:** RAG multimodal: PDFs viram trechos de texto, tabelas e figuras; busca léxica, semântica e híbrida no Chroma; respostas com citações; avaliação da busca e das respostas; o mesmo RAG em LangChain, LlamaIndex e Pydantic AI.
+
 ## Estrutura
 
 ```
@@ -23,12 +25,19 @@ projeto-multimodal/
 │   ├── esquemas.py   classes Pydantic das respostas
 │   ├── validacao.py  regras de negócio
 │   ├── prompts.py    leitura dos prompts versionados
+│   ├── ingestao.py   PDF vira trechos: texto, tabelas e figuras (Encontro 4)
+│   ├── embeddings.py texto e imagens viram vetores (modelo local ou Gemini)
+│   ├── indice.py     Chroma + BM25: busca léxica, semântica e híbrida
+│   ├── rag.py        figuras descritas, contexto com citações e resposta
+│   ├── avaliacao_rag.py acerto@k, MRR e modelo juiz
 │   └── uso.py        registro de tokens, latência e custo em logs/uso.csv
 ├── prompts/          prompts versionados (.md)
 ├── praticas/         scripts das aulas e os quizzes
 ├── app/              interfaces em Gradio (extrator, assistente) e Streamlit (extrator, chat)
 ├── notebooks/        plano B: as mesmas práticas no Colab
 ├── dados/exemplos/   imagens de teste (geradas pelos scripts)
+├── dados/manuais/    PDFs da marca fictícia Vortina e perguntas.json (Encontro 4)
+├── dados/indice/     índices do Chroma e figuras extraídas (criado pelas práticas; fora do Git)
 └── logs/             uso.csv (criado na primeira chamada)
 ```
 
@@ -75,6 +84,22 @@ app/assistente.py   responder(message, history, memoria, ler_em_voz)   a interfa
 
 A API não guarda nada entre uma chamada e outra: o histórico é reenviado a cada pergunta, e `src/contexto.py` decide quanto dele reenviar.
 
+### E no RAG (Encontro 4)
+
+```
+INDEXAR (uma vez)                                         PERGUNTAR (a cada mensagem)
+dados/manuais/*.pdf                                       pergunta
+ │                                                         │
+ ├─► src/ingestao.py  ler_pdf()                            ├─► src/indice.py  buscar(modo="hibrida")
+ │     texto por página ──► dividir() ──► trechos          │     BM25 (palavras) + Chroma (significado), unidos por RRF
+ │     tabelas em Markdown ─────────────► trechos          │
+ │     figuras em PNG ──► src/rag.py descrever_figuras()   ├─► src/rag.py  montar_contexto()
+ │                        (modelo de visão, com cache)     │     "[1] (manual.pdf, p. 2) ..." + imagens das figuras
+ ├─► src/embeddings.py  embed_textos()                     │
+ │     modelo local (fastembed) ou API do Gemini           ├─► src/cliente.py  chamar_modelo() ──► resposta com [1], [2]
+ └─► src/indice.py  adicionar()  ──► dados/indice/chroma/  └─► fontes: documento e página de cada trecho
+```
+
 ## Preparação (uma vez)
 
 1. Instale o **Python 3.10 ou mais novo** e o **VS Code**, com as extensões **Python** e **GitHub Copilot**.
@@ -105,7 +130,7 @@ Rode sempre a partir da pasta raiz do projeto, com o ambiente virtual ativado.
 
 Para usar a sua própria foto na Prática 1: `python praticas/p1_nota_fiscal.py dados/minha_nota.jpg` (sem dados pessoais).
 
-**Entrega:** preencha `praticas/quiz_encontro2.py` (nome, tema do Trabalho Orientado, quiz e justificativa da Prática 3), rode-o e envie o link do repositório ou o `.zip` do projeto **sem o arquivo `.env` e sem a pasta `.venv`**.
+**Entrega:** preencha `praticas/quiz_encontro2.py` (nome, tema do Trabalho Orientado, quiz e justificativa da Prática 3), rode-o e envie **só esse arquivo** pelo portal.
 
 ## Práticas do Encontro 3
 
@@ -125,7 +150,26 @@ Se você já tinha o projeto do Encontro 2, rode de novo `pip install -r require
 
 Os apps em Gradio abrem em `http://127.0.0.1:7860`; os em Streamlit, em `http://localhost:8501`. Para parar, **Ctrl+C** no terminal. A síntese de fala usa o `edge-tts`, gratuito e sem chave, bom para protótipos; a transcrição precisa da chave do Groq.
 
-**Entrega do Encontro 3:** preencha `praticas/quiz_encontro3.py` (nome, tema, interface imaginada, quiz de 11 perguntas e estratégia de memória), rode-o e envie como no Encontro 2.
+**Entrega do Encontro 3:** preencha `praticas/quiz_encontro3.py` (nome, tema, interface imaginada, quiz de 11 perguntas e estratégia de memória), rode-o e envie **só esse arquivo** pelo portal.
+
+## Práticas do Encontro 4
+
+Se você já tinha o projeto do Encontro 3, rode de novo `pip install -r requirements.txt` (entraram `chromadb`, `fastembed` e `rank-bm25`). Na primeira vez, o modelo de embeddings local é baixado (cerca de 220 MB) para a pasta `.modelos/`; depois, tudo roda sem internet e sem enviar os documentos para fora.
+
+| Prática | Comando | O que mostra |
+| --- | --- | --- |
+| 6 | `python praticas/p6_ingestao.py` | um PDF vira trechos de texto, tabela e figura; três tamanhos de chunk; a sobreposição; o ponto cego das figuras (sem API) |
+| 7 | `python praticas/p7_busca.py` | busca "na unha" com vetores; léxica x semântica x híbrida; o Chroma com filtro por metadados (sem API) |
+| 8 | `python praticas/p8_rag.py` | RAG completo com figuras descritas e citações; a mesma pergunta sem as figuras; `--clip` busca figuras pela imagem; `--chat` conversa livre |
+| 9 | `python praticas/p9_avaliar.py` | acerto@k e MRR por modo de busca e tipo de pergunta; `--tamanho 300` compara chunks; `--juiz 8` avalia respostas |
+| App | `python app/assistente_rag.py` | assistente com fontes e figuras ao lado da resposta; aba para indexar os **seus** PDFs |
+| Demo | `python praticas/demo_langchain.py` | o mesmo RAG em LangChain (instale os pacotes do comentário em `requirements.txt`) |
+| Demo | `python praticas/demo_llamaindex.py` | o mesmo RAG em LlamaIndex |
+| Demo | `python praticas/demo_pydantic_ai_rag.py` | a busca como ferramenta de um agente, com saída `RespostaComFontes` |
+
+Os seus documentos: copie os PDFs para `dados/meus_documentos/` (a pasta fica fora do Git) e rode `python praticas/p8_rag.py --pasta dados/meus_documentos --indice meus --chat`, ou use a aba **Meus documentos** do app.
+
+**Entrega do Encontro 4:** preencha `praticas/quiz_encontro4.py` (nome, documentos que pretende usar no Trabalho Orientado, quiz de 10 perguntas e as decisões de chunk, busca e figuras), rode-o e envie **só esse arquivo** pelo portal.
 
 ## Plano B
 

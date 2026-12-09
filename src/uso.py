@@ -2,15 +2,18 @@
 import csv
 from datetime import datetime
 
-from src.config import PASTA_LOGS, PRECOS, PRECOS_AUDIO
+from src.config import PASTA_LOGS, PRECOS, PRECOS_AUDIO, PRECOS_MODELO
 
 ARQUIVO = PASTA_LOGS / "uso.csv"
 COLUNAS = ["quando", "provedor", "modelo", "tok_entrada", "tok_saida", "latencia_s", "custo_usd", "status", "etiqueta"]
 
 
-def custo(provedor, tok_entrada, tok_saida):
-    """custo = tokens de entrada × preço de entrada + tokens de saída × preço de saída (preços por milhão)."""
-    p_in, p_out = PRECOS.get(provedor, (0.0, 0.0))
+def custo(provedor, tok_entrada, tok_saida, modelo=None):
+    """custo = tokens de entrada × preço de entrada + tokens de saída × preço de saída (preços por milhão).
+
+    Alguns modelos têm preço próprio (ex.: embeddings, Encontro 4): PRECOS_MODELO tem prioridade.
+    """
+    p_in, p_out = PRECOS_MODELO.get(modelo) or PRECOS.get(provedor, (0.0, 0.0))
     return (tok_entrada * p_in + tok_saida * p_out) / 1_000_000
 
 
@@ -26,7 +29,7 @@ def registrar(provedor, modelo, tok_entrada, tok_saida, latencia, status="ok", e
 
     Para transcrições, informe segundos_audio: o custo passa a ser calculado por tempo de áudio.
     """
-    valor = custo_audio(provedor, segundos_audio) if segundos_audio else custo(provedor, tok_entrada, tok_saida)
+    valor = custo_audio(provedor, segundos_audio) if segundos_audio else custo(provedor, tok_entrada, tok_saida, modelo)
     PASTA_LOGS.mkdir(exist_ok=True)
     novo = not ARQUIVO.exists()
     with open(ARQUIVO, "a", newline="", encoding="utf-8") as f:

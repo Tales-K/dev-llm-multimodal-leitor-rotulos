@@ -8,5 +8,11 @@ gradio>=6.0
 pymupdf>=1.24
 edge-tts>=7.0
 streamlit>=1.40
-# Opcional (demonstração do professor, aprofundado no Encontro 4):
+# Encontro 4: RAG multimodal
+chromadb>=1.0
+fastembed>=0.7
+rank-bm25>=0.2
+# Opcional (demonstrações do professor no Encontro 4):
+# langchain-core langchain-text-splitters langchain-chroma langchain-openai
+# llama-index-core llama-index-llms-openai-like
 # pydantic-ai-slim[openai]>=1.0

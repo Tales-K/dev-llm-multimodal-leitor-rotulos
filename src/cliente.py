@@ -321,3 +321,34 @@ def _duracao(caminho):
             return w.getnframes() / w.getframerate()
     except Exception:
         return None
+
+
+# ---------------------------------------------------------------------------
+# Encontro 4 · embeddings por API (o caminho "gemini" de src/embeddings.py)
+# ---------------------------------------------------------------------------
+
+def embeddings_api(textos, modelo, provedor="gemini", tentativas=4, etiqueta="embeddings", timeout=60):
+    """Pede ao provedor os vetores de uma lista de textos (endpoint /embeddings). Devolve uma lista de listas.
+
+    Mesmo cliente, mesma retentativa com backoff, mesmo registro de uso: embeddings também custam tokens
+    e também batem no limite de requisições do plano gratuito.
+    """
+    if provedor not in clientes:
+        raise RuntimeError(f"Embeddings por API precisam da chave do provedor '{provedor}' no .env. "
+                           "Ou use EMBEDDINGS=local, que roda no seu computador.")
+    for t in range(tentativas):
+        inicio = time.time()
+        try:
+            r = clientes[provedor].embeddings.create(model=modelo, input=list(textos), timeout=timeout)
+        except Exception as erro:
+            cod = _codigo(erro)
+            if cod in REPETIR and t < tentativas - 1:
+                espera = _espera(erro, t)
+                print(f"[{provedor}] embeddings: erro {cod}; nova tentativa em {espera:.1f} s")
+                time.sleep(espera)
+                continue
+            uso.registrar(provedor, modelo, 0, 0, time.time() - inicio, status=f"erro {cod}", etiqueta=etiqueta)
+            raise
+        tokens = getattr(getattr(r, "usage", None), "prompt_tokens", None) or sum(len(x) // 4 for x in textos)
+        uso.registrar(provedor, modelo, tokens, 0, time.time() - inicio, etiqueta=etiqueta)
+        return [d.embedding for d in r.data]
