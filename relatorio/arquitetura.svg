@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Arial, Helvetica, sans-serif" font-size="13">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#37474f"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="430" fill="#ffffff"/>
+
+  <!-- Usuário -->
+  <rect x="20" y="40" width="150" height="80" rx="10" fill="#eceff1" stroke="#546e7a"/>
+  <text x="95" y="72" text-anchor="middle" font-weight="bold">Usuário</text>
+  <text x="95" y="92" text-anchor="middle">foto do rótulo</text>
+  <text x="95" y="108" text-anchor="middle">pergunta (texto ou voz)</text>
+
+  <!-- Interface -->
+  <rect x="230" y="30" width="190" height="100" rx="10" fill="#e8f5e9" stroke="#2e7d32"/>
+  <text x="325" y="58" text-anchor="middle" font-weight="bold">Interface (app/)</text>
+  <text x="325" y="78" text-anchor="middle">leitor_rotulos.py, Gradio</text>
+  <text x="325" y="96" text-anchor="middle">campos lidos, avisos,</text>
+  <text x="325" y="112" text-anchor="middle">conversa e custo</text>
+
+  <!-- src -->
+  <rect x="480" y="20" width="400" height="250" rx="10" fill="#e3f2fd" stroke="#1565c0"/>
+  <text x="680" y="44" text-anchor="middle" font-weight="bold">Lógica (src/)</text>
+  <rect x="500" y="58" width="170" height="44" rx="6" fill="#ffffff" stroke="#1565c0"/>
+  <text x="585" y="77" text-anchor="middle">rotulos.py</text>
+  <text x="585" y="93" text-anchor="middle" font-size="11">ler_rotulo · perguntar</text>
+  <rect x="690" y="58" width="170" height="44" rx="6" fill="#ffffff" stroke="#1565c0"/>
+  <text x="775" y="77" text-anchor="middle">prompts/ (v1, v2)</text>
+  <text x="775" y="93" text-anchor="middle" font-size="11">prompts versionados</text>
+  <rect x="500" y="116" width="170" height="44" rx="6" fill="#ffffff" stroke="#1565c0"/>
+  <text x="585" y="135" text-anchor="middle">midia.py</text>
+  <text x="585" y="151" text-anchor="middle" font-size="11">reduz a foto (1024 px)</text>
+  <rect x="690" y="116" width="170" height="44" rx="6" fill="#ffffff" stroke="#1565c0"/>
+  <text x="775" y="135" text-anchor="middle">validacao.py</text>
+  <text x="775" y="151" text-anchor="middle" font-size="11">validade, alergênicos</text>
+  <rect x="500" y="174" width="170" height="44" rx="6" fill="#ffffff" stroke="#1565c0"/>
+  <text x="585" y="193" text-anchor="middle">esquemas.py</text>
+  <text x="585" y="209" text-anchor="middle" font-size="11">Rotulo (Pydantic)</text>
+  <rect x="690" y="174" width="170" height="44" rx="6" fill="#ffffff" stroke="#1565c0"/>
+  <text x="775" y="193" text-anchor="middle">cliente.py</text>
+  <text x="775" y="209" text-anchor="middle" font-size="11">retentativa, cache, reserva</text>
+  <rect x="500" y="228" width="170" height="34" rx="6" fill="#ffffff" stroke="#1565c0"/>
+  <text x="585" y="250" text-anchor="middle">uso.py → logs/uso.csv</text>
+
+  <!-- Groq -->
+  <rect x="620" y="320" width="260" height="90" rx="10" fill="#fff3e0" stroke="#ef6c00"/>
+  <text x="750" y="348" text-anchor="middle" font-weight="bold">API do Groq</text>
+  <text x="750" y="368" text-anchor="middle">qwen/qwen3.8-27b (visão)</text>
+  <text x="750" y="386" text-anchor="middle">whisper-large-v3-turbo (voz)</text>
+
+  <!-- Avaliação -->
+  <rect x="230" y="300" width="300" height="110" rx="10" fill="#f3e5f5" stroke="#6a1b9a"/>
+  <text x="380" y="326" text-anchor="middle" font-weight="bold">Avaliação (avaliacao/)</text>
+  <text x="380" y="346" text-anchor="middle">casos.json: fotos de dados/rotulos/</text>
+  <text x="380" y="364" text-anchor="middle">e campos esperados</text>
+  <text x="380" y="382" text-anchor="middle">avaliar_rotulos.py: acerto por campo,</text>
+  <text x="380" y="400" text-anchor="middle">tokens, latência e custo</text>
+
+  <!-- Setas: caminho de uma requisição -->
+  <line x1="170" y1="80" x2="228" y2="80" stroke="#37474f" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="199" y="72" text-anchor="middle" font-size="12" fill="#37474f">1</text>
+  <line x1="420" y1="80" x2="498" y2="80" stroke="#37474f" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="459" y="72" text-anchor="middle" font-size="12" fill="#37474f">2</text>
+  <line x1="790" y1="218" x2="790" y2="318" stroke="#37474f" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="800" y="290" font-size="12" fill="#37474f">3</text>
+  <line x1="750" y1="318" x2="750" y2="222" stroke="#ef6c00" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#seta)"/>
+  <text x="732" y="290" font-size="12" fill="#ef6c00">4</text>
+  <line x1="498" y1="80" x2="422" y2="112" stroke="#37474f" stroke-width="2" marker-end="url(#seta)"/>
+  <text x="452" y="114" font-size="12" fill="#37474f">5</text>
+  <line x1="505" y1="300" x2="505" y2="274" stroke="#6a1b9a" stroke-width="1.5" stroke-dasharray="3,3" marker-end="url(#seta)"/>
+  <text x="20" y="170" font-size="12" fill="#37474f">Caminho de uma leitura:</text>
+  <text x="20" y="188" font-size="11" fill="#37474f">1. a foto chega pela interface</text>
+  <text x="20" y="204" font-size="11" fill="#37474f">2. rotulos.py monta o pedido</text>
+  <text x="20" y="220" font-size="11" fill="#37474f">   (prompt v2 + foto reduzida)</text>
+  <text x="20" y="236" font-size="11" fill="#37474f">3. cliente.py chama o modelo</text>
+  <text x="20" y="252" font-size="11" fill="#37474f">4. JSON volta, Pydantic valida</text>
+  <text x="20" y="268" font-size="11" fill="#37474f">5. regras geram os avisos e a</text>
+  <text x="20" y="284" font-size="11" fill="#37474f">   tela mostra campos e custo</text>
+</svg>

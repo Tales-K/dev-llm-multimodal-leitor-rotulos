@@ -115,7 +115,7 @@ def _mensagens(conteudo, sistema=None, historico=None):
 
 
 def chamar_modelo(conteudo, esquema=None, sistema=None, historico=None, max_tokens=600, tentativas=4,
-                  usar_cache=True, etiqueta="", timeout=60, max_correcoes=2):
+                  usar_cache=True, etiqueta="", timeout=60, max_correcoes=2, temperatura=None):
     """Envia uma mensagem (texto ou lista com texto e imagens) e devolve um objeto Resposta.
 
     conteudo:  texto, ou lista de partes {"type": "text"|"image_url", ...}
@@ -124,6 +124,7 @@ def chamar_modelo(conteudo, esquema=None, sistema=None, historico=None, max_toke
     historico: mensagens anteriores [{"role": "user"|"assistant", "content": ...}], já recortadas
                pela estratégia de memória (src/contexto.py)
     max_correcoes: quantas vezes devolver ao modelo uma resposta fora do esquema, pedindo a correção
+    temperatura: se informada, vai para a API (0 = respostas mais estáveis, útil em extração)
     """
     if not clientes:
         raise RuntimeError("Nenhuma chave encontrada. Copie .env.example para .env e preencha GROQ_API_KEY ou GEMINI_API_KEY.")
@@ -145,6 +146,8 @@ def chamar_modelo(conteudo, esquema=None, sistema=None, historico=None, max_toke
         while t < tentativas:                                  # 3. tentativas para erros temporários
             msgs = mensagens if (esquema is None or nivel == 0) else _com_esquema(mensagens, esquema)
             args = dict(model=modelo, messages=msgs, max_tokens=max_tokens, timeout=timeout)
+            if temperatura is not None:
+                args["temperature"] = temperatura
             if formatos[nivel] is not None:
                 args["response_format"] = formatos[nivel]
             inicio = time.time()

@@ -1,4 +1,64 @@
-# Projeto multimodal · Desenvolvimento de Aplicações Interativas com LLMs Multimodais
+# Leitor de rótulos de produtos
+
+Trabalho Orientado da disciplina Desenvolvimento de Aplicações Interativas com LLMs Multimodais (PUC Minas, pós-graduação em IA Generativa e Aplicações com LLMs).
+
+Integrantes: Tales Rodrigo Ferreira Kerschner e Tiago Rafael Ferreira Kerschner.
+
+A pessoa envia a foto do rótulo de um produto (até 3 fotos do mesmo produto) e o aplicativo mostra o que leu: nome, marca, ingredientes, declaração de alérgicos, glúten, lactose, lupa frontal "alto em", validade, lote, conteúdo líquido e calorias por porção. Regras simples avisam quando o produto está vencido ou perto de vencer, e quando a leitura parece contraditória (por exemplo, trigo nos ingredientes sem trigo na declaração de alérgicos). Depois a pessoa pode fazer perguntas sobre o produto, escritas ou gravadas, e a conversa lembra das perguntas anteriores.
+
+O modelo é o `qwen/qwen3.8-27b` no Groq, com visão. A transcrição de voz usa o `whisper-large-v3-turbo`, também no Groq.
+
+## Como rodar do zero
+
+1. Instale o Python 3.10 ou mais novo.
+2. Na pasta do projeto, crie e ative um ambiente virtual e instale as dependências:
+
+   ```
+   python -m venv .venv
+   source .venv/bin/activate          # no Windows: .venv\Scripts\activate
+   pip install -r requirements.txt
+   ```
+
+3. Copie `.env.example` para `.env` e preencha `GROQ_API_KEY` com uma chave do Groq (https://console.groq.com/keys). A chave fica só no `.env`, que não vai para o GitHub.
+4. Rode a interface e abra o endereço que aparecer no terminal (normalmente http://127.0.0.1:7860):
+
+   ```
+   python app/leitor_rotulos.py
+   ```
+
+5. Para rodar os testes das regras e a avaliação do conjunto de teste:
+
+   ```
+   python testes/test_validacao_rotulo.py
+   python avaliacao/avaliar_rotulos.py
+   ```
+
+## Telas
+
+TELAS_AQUI
+
+## Arquivos do leitor de rótulos
+
+| Arquivo | O que faz |
+| --- | --- |
+| `app/leitor_rotulos.py` | Interface em Gradio: envio das fotos, campos lidos, avisos, conversa e custo |
+| `src/rotulos.py` | Lê o rótulo (`ler_rotulo`) e responde perguntas sobre ele (`perguntar`), com memória completa |
+| `src/esquemas.py` | Classe `Rotulo` (Pydantic) e a normalização da validade |
+| `src/validacao.py` | `conferir_rotulo`: validade, alergênicos e glúten contraditórios |
+| `prompts/rotulo_v1.md`, `prompts/rotulo_v2.md` | Prompts de leitura versionados; o cabeçalho da v2 diz o que mudou |
+| `prompts/rotulo_conversa_v1.md` | Prompt da conversa sobre o rótulo |
+| `dados/rotulos/` | Fotos de rótulos tiradas por nós, sem dados pessoais |
+| `avaliacao/casos.json` | Conjunto de teste: fotos e campos esperados, conferidos na embalagem |
+| `avaliacao/avaliar_rotulos.py` | Mede acerto por campo, tokens, latência e custo de cada versão do prompt |
+| `testes/test_validacao_rotulo.py` | Testes das regras, sem chamar o modelo |
+| `relatorio/` | Relatório do trabalho, diagrama da arquitetura e prints das telas |
+| `REGISTRO_IA.md` | Registro do uso de assistentes de IA |
+
+## Origem do código
+
+O projeto parte do projeto-modelo das aulas (pasta `projeto-multimodal` fornecida pelo professor Maurício Rodrigues da Silva), que já trazia o cliente com retentativa, cache, provedor reserva e registro de custo, a leitura de prompts versionados, a preparação de imagens, a transcrição de voz e as práticas dos Encontros 2 a 4. O leitor de rótulos acrescenta os arquivos da tabela acima. As práticas e a documentação das aulas continuam abaixo.
+
+# Material das aulas (base do projeto)
 
 Modelo de projeto da disciplina (PUC Minas). Ele começa no Encontro 2 e cresce a cada encontro até virar o seu Trabalho Orientado.
 
