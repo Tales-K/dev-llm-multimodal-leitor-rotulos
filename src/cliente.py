@@ -115,7 +115,7 @@ def _mensagens(conteudo, sistema=None, historico=None):
 
 
 def chamar_modelo(conteudo, esquema=None, sistema=None, historico=None, max_tokens=600, tentativas=4,
-                  usar_cache=True, etiqueta="", timeout=60, max_correcoes=2, temperatura=None):
+                  usar_cache=True, etiqueta="", timeout=60, max_correcoes=2, temperatura=None, forcar_modelo=None):
     """Envia uma mensagem (texto ou lista com texto e imagens) e devolve um objeto Resposta.
 
     conteudo:  texto, ou lista de partes {"type": "text"|"image_url", ...}
@@ -125,20 +125,21 @@ def chamar_modelo(conteudo, esquema=None, sistema=None, historico=None, max_toke
                pela estratégia de memória (src/contexto.py)
     max_correcoes: quantas vezes devolver ao modelo uma resposta fora do esquema, pedindo a correção
     temperatura: se informada, vai para a API (0 = respostas mais estáveis, útil em extração)
+    forcar_modelo: usa este modelo em vez do configurado para o provedor (ex.: comparar modelos na avaliação)
     """
     if not clientes:
         raise RuntimeError("Nenhuma chave encontrada. Copie .env.example para .env e preencha GROQ_API_KEY ou GEMINI_API_KEY.")
     mensagens = _mensagens(conteudo, sistema, historico)
 
     # 1. Cache: mesmo pedido -> mesma impressão digital (hash) -> resposta guardada
-    chave_cache = hashlib.sha256(json.dumps([mensagens, esquema.__name__ if esquema else None]).encode()).hexdigest()
+    chave_cache = hashlib.sha256(json.dumps([mensagens, esquema.__name__ if esquema else None, forcar_modelo]).encode()).hexdigest()
     if usar_cache and chave_cache in CACHE:
         r = CACHE[chave_cache]
         return Resposta(r.conteudo, r.tok_entrada, r.tok_saida, r.provedor, r.modelo, 0.0, do_cache=True, bruto=r.bruto)
 
     ultimo_erro = None
     for prov in ORDEM:                                         # 2. principal, depois reservas
-        modelo = PROVEDORES[prov]["modelo"]
+        modelo = forcar_modelo or PROVEDORES[prov]["modelo"]
         formatos = _formatos(esquema)
         nivel = 0
         correcoes = 0

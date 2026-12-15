@@ -3,7 +3,8 @@
 O conjunto de teste fica em avaliacao/casos.json: cada caso tem as fotos (em dados/rotulos/) e os campos
 esperados, conferidos à mão na embalagem. Só os campos presentes em "esperado" são comparados.
 
-Configurações comparadas (CONFIGS): versão do prompt e tamanho da imagem enviada.
+Configurações comparadas (CONFIGS): versão do prompt, tamanho da imagem enviada e, como alternativa de modelo,
+OCR local (RapidOCR) seguido de um modelo só de texto (gpt-oss-120b no Groq).
 
 Como rodar, a partir da raiz do projeto:
     python avaliacao/avaliar_rotulos.py              # roda todas as configurações
@@ -25,15 +26,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from pydantic import ValidationError  # noqa: E402
 
 from src.config import PASTA_DADOS  # noqa: E402
-from src.rotulos import ler_rotulo  # noqa: E402
+from src.rotulos import ler_rotulo, ler_rotulo_ocr  # noqa: E402
 from src.uso import custo  # noqa: E402
 
 PASTA = Path(__file__).resolve().parent
 FOTOS = PASTA_DADOS / "rotulos"
 SAIDA = PASTA / "resultados"
 
-# (nome, versão do prompt, lado maior da imagem em px)
-CONFIGS = [("v1-1024", "rotulo_v1", 1024), ("v2-1024", "rotulo_v2", 1024), ("v2-768", "rotulo_v2", 768)]
+# (nome, versão do prompt, lado maior da imagem em px; None = OCR local + modelo de texto, sem imagem)
+CONFIGS = [("v1-1024", "rotulo_v1", 1024), ("v2-1024", "rotulo_v2", 1024), ("v2-768", "rotulo_v2", 768),
+           ("ocr+gpt-oss", "rotulo_v2", None)]
 CAMPOS = ["eh_rotulo", "produto", "marca", "ingredientes", "alergicos_contem", "alergicos_pode_conter", "gluten",
           "lactose", "alto_em", "validade", "lote", "conteudo_liquido", "porcao", "energia_kcal_porcao"]
 
@@ -86,9 +88,13 @@ def avaliar(casos, nome, versao, lado):
         fotos = [str(FOTOS / f) for f in caso["fotos"]]
         inicio = time.time()
         try:
-            rotulo, _, r = ler_rotulo(fotos, versao=versao, lado_max=lado, etiqueta=f"aval-{nome}", usar_cache=False)
+            if lado is None:
+                rotulo, _, r = ler_rotulo_ocr(fotos, versao=versao, etiqueta=f"aval-{nome}", usar_cache=False)
+            else:
+                rotulo, _, r = ler_rotulo(fotos, versao=versao, lado_max=lado, etiqueta=f"aval-{nome}",
+                                          usar_cache=False)
             lido, tok_in, tok_out, erro = rotulo.model_dump(), r.tok_entrada, r.tok_saida, ""
-            gasto = custo(r.provedor, tok_in, tok_out)
+            gasto = custo(r.provedor, tok_in, tok_out, r.modelo)
         except (ValidationError, RuntimeError) as e:
             lido, tok_in, tok_out, erro, gasto = {}, 0, 0, type(e).__name__, 0.0
         latencia = time.time() - inicio

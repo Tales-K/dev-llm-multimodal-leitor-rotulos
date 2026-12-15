@@ -32,6 +32,31 @@ def ler_rotulo(imagens, versao=VERSAO_PROMPT, lado_max=LADO_LEITURA, etiqueta="l
     return r.conteudo, conferir_rotulo(r.conteudo), r
 
 
+MODELO_TEXTO = "openai/gpt-oss-120b"   # alternativa comparada: OCR local + modelo que só lê texto
+_ocr = None
+
+
+def texto_ocr(caminho):
+    """Texto da foto pelo OCR local (RapidOCR, roda na CPU, sem custo de API), uma linha por trecho achado."""
+    global _ocr
+    if _ocr is None:
+        from rapidocr_onnxruntime import RapidOCR    # import tardio: só a avaliação usa
+        _ocr = RapidOCR()
+    resultado, _ = _ocr(str(caminho))
+    return "\n".join(trecho[1] for trecho in (resultado or []))
+
+
+def ler_rotulo_ocr(imagens, versao=VERSAO_PROMPT, modelo=MODELO_TEXTO, etiqueta="leitor-ocr", usar_cache=True):
+    """Mesma saída de ler_rotulo, mas a foto vira texto no OCR local e o modelo recebe só esse texto."""
+    sistema, usuario = carregar(versao)
+    blocos = [f"[Foto {i + 1}]\n{texto_ocr(c)}" for i, c in enumerate(imagens)]
+    pedido = (f"{usuario}\n\nVocê não recebe a imagem: abaixo está o texto que um OCR extraiu da(s) foto(s), "
+              "na ordem em que aparece, às vezes com palavras coladas ou letras trocadas.\n\n" + "\n\n".join(blocos))
+    r = chamar_modelo(pedido, esquema=Rotulo, sistema=sistema, max_tokens=1500, etiqueta=etiqueta,
+                      usar_cache=usar_cache, temperatura=0, forcar_modelo=modelo)
+    return r.conteudo, conferir_rotulo(r.conteudo), r
+
+
 def _abertura(imagens, rotulo):
     """Primeiro turno da conversa: as fotos e os campos já extraídos (o modelo não precisa reler tudo)."""
     campos = json.dumps(rotulo.model_dump(), ensure_ascii=False)

@@ -30,7 +30,10 @@ PROVEDORES = {
 PRECOS = {"groq": (0.80, 4.00), "gemini": (0.75, 3.75), "openai": (0.15, 0.60)}
 
 # Embeddings (Encontro 4): preço por milhão de tokens de entrada. Modelos locais custam zero.
-PRECOS_MODELO = {"gemini-embedding-001": (0.15, 0.0)}
+PRECOS_MODELO = {"gemini-embedding-001": (0.15, 0.0),
+                 # alternativa comparada no Trabalho Orientado (OCR local + modelo só de texto); preço do Groq
+                 # reajustado em 01/12/2026
+                 "openai/gpt-oss-120b": (0.33, 0.71)}
 
 # Transcrição de áudio (Encontro 3): US$ por hora de áudio. O Groq cobra no mínimo 10 s por pedido.
 PRECOS_AUDIO = {"groq": 0.04, "openai": 0.18}

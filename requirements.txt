@@ -12,6 +12,8 @@ streamlit>=1.40
 chromadb>=1.0
 fastembed>=0.7
 rank-bm25>=0.2
+# Trabalho Orientado: OCR local, só para a alternativa comparada na avaliação
+rapidocr_onnxruntime>=1.4
 # Opcional (demonstrações do professor no Encontro 4):
 # langchain-core langchain-text-splitters langchain-chroma langchain-openai
 # llama-index-core llama-index-llms-openai-like
