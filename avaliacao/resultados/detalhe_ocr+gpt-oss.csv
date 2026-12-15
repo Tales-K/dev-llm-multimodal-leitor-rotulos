@@ -1,0 +1,154 @@
+config,caso,campo,acerto,esperado,lido,tok_entrada,tok_saida,latencia_s,custo_usd
+ocr+gpt-oss,mentos,eh_rotulo,1,true,true,1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,produto,1,"""Pure Fresh""","""Mentos Purefresh""",1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,marca,0,"""Mentos""","""Perfetti van Melle""",1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,ingredientes,0,"[""goma base"", ""maltodextrina"", ""óleo de canola"", ""amido"", ""dextrina"", ""gordura de coco hidrogenada"", ""maltitol"", ""sorbitol"", ""xilitol"", ""aspartame"", ""glicerol"", ""goma xantana"", ""lecitinas"", ""cera de carnaúba"", ""curcumina""]",[],1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,alergicos_contem,0,"[""soja""]","[""soja"", ""fenilalanina""]",1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,alergicos_pode_conter,1,[],[],1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,gluten,0,"""não contém""",null,1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,lactose,1,null,null,1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,alto_em,1,[],[],1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,validade,0,"""10/2028""",null,1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,porcao,0,"""3 g""","""3 g (112 unidades)""",1832,792,5.84,0.001167
+ocr+gpt-oss,mentos,energia_kcal_porcao,1,5,5.0,1832,792,5.84,0.001167
+ocr+gpt-oss,shoyu_sakura,eh_rotulo,1,true,true,1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,produto,1,"""Shoyu""","""Shoyu Molho de Soja""",1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,marca,1,"""Sakura""","""Sakura""",1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,ingredientes,0,"[""água"", ""sal"", ""soja"", ""milho"", ""açúcar"", ""corante caramelo"", ""glutamato monossódico"", ""sorbato de potássio""]","[""AGUASALSOJA"", ""MLHO"", ""ACUCARCORANTECARAMELOIIREALCADOR"", ""DESABORGLUTAMATOMONOSSODICOE"", ""CONSERVADORSORBATODEPOTASSIO""]",1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,alergicos_contem,1,"[""soja""]","[""soja""]",1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,alergicos_pode_conter,1,[],[],1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,gluten,1,"""não contém""","""não contém""",1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,lactose,1,null,null,1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,alto_em,1,[],[],1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,validade,1,"""04/2027""","""04/2027""",1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,conteudo_liquido,0,"""150 ml""",null,1786,973,4.6,0.00128
+ocr+gpt-oss,shoyu_sakura,energia_kcal_porcao,1,null,null,1786,973,4.6,0.00128
+ocr+gpt-oss,creme_avela_ritter,eh_rotulo,0,true,ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,produto,0,"""Creme de avelã""",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,marca,0,"""Ritter""",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,ingredientes,0,"[""açúcar"", ""óleo de canola"", ""cacau em pó"", ""pasta de avelã"", ""leite em pó desnatado"", ""soro de leite em pó"", ""gordura vegetal"", ""lecitina"", ""poliglicerol"", ""aromatizante""]",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,alergicos_contem,0,"[""avelã"", ""leite"", ""soja""]",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,alergicos_pode_conter,0,"[""trigo"", ""aveia"", ""amendoim"", ""amêndoa"", ""castanha-de-caju"", ""castanha-do-pará"", ""pecãs"", ""pistache""]",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,gluten,0,"""contém""",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,lactose,0,"""contém""",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,alto_em,0,"[""açúcar adicionado""]",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,validade,0,"""08/08/2027""",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,lote,0,"""26127""",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,conteudo_liquido,0,"""550 g""",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,porcao,0,"""20 g""",ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,creme_avela_ritter,energia_kcal_porcao,0,106,ValidationError,0,0,88.01,0.0
+ocr+gpt-oss,batata_palha_crispa,eh_rotulo,1,true,true,1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,produto,0,"""Batata palha""","""CROCANTE SABOROSA""",1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,marca,0,"""Crispa""","""AGUIA COMERCIO DE ALIMENTOS LTDA""",1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,ingredientes,1,"[""batata"", ""gordura de palma"", ""sal""]","[""Batata"", ""gordura de palma"", ""sal""]",1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,alergicos_contem,1,[],[],1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,alergicos_pode_conter,1,[],[],1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,gluten,1,"""não contém""","""não contém""",1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,lactose,1,null,null,1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,alto_em,1,"[""gordura saturada""]","[""gordura saturada""]",1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,validade,1,null,null,1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,porcao,1,"""25 g""","""25 g (1 xícara de chá)""",1902,1072,14.12,0.001389
+ocr+gpt-oss,batata_palha_crispa,energia_kcal_porcao,1,141,141.0,1902,1072,14.12,0.001389
+ocr+gpt-oss,sal_parrilla,eh_rotulo,1,true,true,1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,produto,0,"""Sal parrilla""","""BParrilla URUGUAIO CHURRASCO BEM TEMPERADO""",1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,marca,1,"""Extremo Sabor""","""EXTREMOSABOR""",1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,ingredientes,0,"[""sal granulado parrilla""]",[],1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,alergicos_contem,1,[],[],1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,alergicos_pode_conter,1,[],[],1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,gluten,1,"""não contém""","""não contém""",1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,lactose,1,null,null,1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,alto_em,1,[],[],1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,validade,1,"""15/05/2026""","""15/05/2026""",1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,lote,1,"""139""","""L139""",1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,conteudo_liquido,1,"""750 g""","""750 g""",1657,1073,10.24,0.001309
+ocr+gpt-oss,sal_parrilla,porcao,0,"""1 g""",null,1657,1073,10.24,0.001309
+ocr+gpt-oss,tapioca_cordeiro,eh_rotulo,1,true,true,2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,produto,1,"""Tapioca""","""Tapioca Core""",2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,marca,1,"""Cordeiro""","""Cordeiro""",2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,ingredientes,1,"[""fécula de mandioca"", ""água"", ""sal"", ""ácido cítrico""]","[""fécula de mandioca"", ""água"", ""sal"", ""presunto"", ""ácido cítrico"", ""requeijão""]",2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,alergicos_contem,1,[],[],2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,alergicos_pode_conter,1,[],[],2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,gluten,1,"""não contém""","""não contém""",2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,lactose,1,null,null,2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,alto_em,1,[],[],2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,validade,0,"""02/03/2027""",null,2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,lote,0,"""869""",null,2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,porcao,1,"""50 g""","""50 g (1/2 xícara de chá)""",2082,1002,49.88,0.001398
+ocr+gpt-oss,tapioca_cordeiro,energia_kcal_porcao,1,102,102.0,2082,1002,49.88,0.001398
+ocr+gpt-oss,sal_moido_fritz_frida,eh_rotulo,1,true,true,1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,produto,1,"""Sal moído""","""SAL MOÍDO""",1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,marca,1,"""Fritz & Frida""","""Fritz Frida""",1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,ingredientes,1,"[""cloreto de sódio"", ""iodato de potássio"", ""ferrocianeto de sódio""]","[""Cloreto de sódio"", ""iodato de potássio"", ""ferrocianeto de sódio""]",1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,alergicos_contem,1,[],[],1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,alergicos_pode_conter,1,[],[],1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,gluten,1,"""não contém""","""não contém""",1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,lactose,1,null,null,1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,alto_em,1,[],[],1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,validade,1,"""24/07/2027""","""24/07/2027""",1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,lote,0,"""90205""","""L.90206""",1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,conteudo_liquido,1,"""1 kg""","""1 kg""",1771,838,20.4,0.001179
+ocr+gpt-oss,sal_moido_fritz_frida,porcao,0,"""1 g""","""1 g (1/4 colher de chá)""",1771,838,20.4,0.001179
+ocr+gpt-oss,nescau,eh_rotulo,1,true,true,1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,produto,1,"""Nescau""","""NESCAU""",1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,ingredientes,0,"[""açúcar"", ""cacau em pó"", ""maltodextrina"", ""carbonato de cálcio"", ""fumarato ferroso"", ""soro de leite em pó"", ""lecitina"", ""aromatizante""]",[],1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,alergicos_contem,0,"[""leite"", ""soja""]","[""glúten""]",1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,alergicos_pode_conter,0,"[""trigo"", ""aveia"", ""cevada""]",[],1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,gluten,1,"""contém""","""contém""",1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,lactose,0,"""contém""",null,1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,alto_em,1,[],[],1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,validade,1,"""01/03/2027""","""01/03/2027""",1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,lote,1,"""6090121021""","""6090121021""",1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,conteudo_liquido,1,"""350 g""","""350 g""",1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,porcao,1,"""20 g""","""20 g (2 colheres de sopa)""",1973,1047,11.92,0.001394
+ocr+gpt-oss,nescau,energia_kcal_porcao,0,76,null,1973,1047,11.92,0.001394
+ocr+gpt-oss,carb_up_gel,eh_rotulo,1,true,true,2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,produto,0,"""Carb Up""","""GEL BLACK""",2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,marca,0,"""Probiótica""","""CARB UP""",2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,ingredientes,0,"[""maltodextrina"", ""água purificada"", ""taurina"", ""glucoronolactona"", ""cafeína"", ""nicotinamida"", ""inositol"", ""pantotenato de cálcio"", ""amido de milho ceroso"", ""citrato monossódico"", ""ácido fosfórico"", ""sorbato de potássio"", ""benzoato de sódio"", ""sucralose""]","[""Maltodexlring"", ""agua"", ""glucoronolactona"", ""cafelna"", ""nicotinamida"", ""inositol"", ""pantotenatodecaiio"", ""donidrato de pinidoxina"", ""nboflavina"", ""canocobalamina"", ""amidode mihoceroso（waxy maize）"", ""reguladordeaadez monassddico"", ""addulante bdido fosforico"", ""aromatizantes atrato"", ""conservadoressorbatodepotassioebenzoatodesodioeedulcorante""]",2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,alergicos_contem,1,[],[],2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,alergicos_pode_conter,1,[],[],2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,gluten,1,"""não contém""","""não contém""",2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,lactose,1,null,null,2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,alto_em,1,[],[],2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,lote,0,"""26087SA""",null,2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,conteudo_liquido,0,"""30 g""",null,2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,porcao,1,"""30 g""","""30g(1 sache)""",2431,1200,97.71,0.001654
+ocr+gpt-oss,carb_up_gel,energia_kcal_porcao,1,72,72.0,2431,1200,97.71,0.001654
+ocr+gpt-oss,mignoneto_sadia,eh_rotulo,1,true,true,1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,produto,0,"""Mignoneto""","""FILE MIGNON SUINO""",1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,marca,0,"""Sadia""","""INDOSTRIA BRASIEIRAL""",1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,ingredientes,0,"[""filé mignon suíno"", ""água"", ""proteína de soja"", ""amido"", ""sal"", ""açúcar"", ""difosfato"", ""carragena"", ""isoascorbato de sódio"", ""carmim de cochonilha"", ""nitrito de sódio"", ""aromas naturais""]",[],1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,alergicos_contem,1,"[""soja""]","[""soja""]",1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,alergicos_pode_conter,1,[],[],1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,gluten,0,"""não contém""","""contém""",1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,lactose,1,null,null,1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,alto_em,1,[],[],1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,validade,0,"""03/01/2027""",null,1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,lote,1,"""271002""","""L6T:271002""",1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,conteudo_liquido,1,"""180 g""","""180 g""",1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,porcao,1,"""40 g""","""40 g (3 fatias)""",1942,1076,23.09,0.001405
+ocr+gpt-oss,mignoneto_sadia,energia_kcal_porcao,1,37,37.0,1942,1076,23.09,0.001405
+ocr+gpt-oss,coca_cola_zero,eh_rotulo,1,true,true,1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,produto,0,"""Coca-Cola Zero""",null,1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,marca,0,"""Coca-Cola""",null,1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,ingredientes,1,[],[],1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,alergicos_contem,1,[],[],1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,alergicos_pode_conter,1,[],[],1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,gluten,1,null,null,1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,lactose,1,null,null,1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,alto_em,1,[],[],1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,validade,0,"""28/12/2026""",null,1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,porcao,1,"""200 ml""","""200 ml (1 copo)""",1595,645,9.59,0.000984
+ocr+gpt-oss,coca_cola_zero,energia_kcal_porcao,1,0,0.0,1595,645,9.59,0.000984
+ocr+gpt-oss,margarina_becel,eh_rotulo,1,true,true,1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,marca,1,"""Becel""","""Becel""",1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,ingredientes,1,[],[],1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,alergicos_contem,1,[],[],1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,alergicos_pode_conter,1,[],[],1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,gluten,1,null,null,1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,lactose,1,"""zero lactose""","""zero lactose""",1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,alto_em,1,[],[],1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,validade,1,"""26/10/2026""","""26/10/2026""",1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,conteudo_liquido,1,"""500 g""","""500 g""",1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,porcao,1,"""10 g""","""10g (1 Colher de sopa)""",1860,755,9.36,0.00115
+ocr+gpt-oss,margarina_becel,energia_kcal_porcao,1,32,32.0,1860,755,9.36,0.00115

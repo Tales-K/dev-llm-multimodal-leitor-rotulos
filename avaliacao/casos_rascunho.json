@@ -1,0 +1,420 @@
+[
+  {
+    "id": "batata_palha_crispa",
+    "fotos": [
+      "batata_palha_crispa.jpg",
+      "batata_palha_crispa_2.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Batata Palha",
+      "marca": "Crispa",
+      "ingredientes": [
+        "batata",
+        "gordura de palma",
+        "sal"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [
+        "sódio"
+      ],
+      "validade": "18/06/2025",
+      "lote": "2107",
+      "conteudo_liquido": null,
+      "porcao": "25 g (1 xícara de chá)",
+      "energia_kcal_porcao": 141.0
+    }
+  },
+  {
+    "id": "carb_up_gel",
+    "fotos": [
+      "carb_up_gel.jpg",
+      "carb_up_gel_2.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "CARB UP GEL BLACK",
+      "marca": "probiótica",
+      "ingredientes": [
+        "Maltodextrina",
+        "água purificada",
+        "Inulina (8mg/30g)",
+        "phenoxietanona (50mg/30g)",
+        "cafeína (30mg/30g)",
+        "nicotinamida (niacina) (4mg/30g)",
+        "Biotina (4mg/30g)",
+        "ácido (ácido pantotênico)",
+        "citrato de taurina (Vitamina B6)",
+        "beta-alanina (Vitamina B2)",
+        "carnitina (Vitamina B12)",
+        "amido de milho (cereal) (maltodextrina)",
+        "regulador de acidez citrato monossódico",
+        "espessante",
+        "ácido tartárico",
+        "aromatizantes",
+        "conservantes",
+        "sorbato de potássio e benzoato de sódio e edulcorante sucralose"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "03/2027",
+      "lote": "L260875A",
+      "conteudo_liquido": "30 g",
+      "porcao": "30 g (1 sachê)",
+      "energia_kcal_porcao": 240.0
+    }
+  },
+  {
+    "id": "coca_cola_zero",
+    "fotos": [
+      "coca_cola_zero.jpg",
+      "coca_cola_zero_2.jpg",
+      "coca_cola_zero_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Coca-Cola Zero Açúcar",
+      "marca": "Coca-Cola",
+      "ingredientes": [],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": null,
+      "lactose": null,
+      "alto_em": [],
+      "validade": "28/01/2026",
+      "lote": null,
+      "conteudo_liquido": null,
+      "porcao": "200 ml (1 copo)",
+      "energia_kcal_porcao": 0.0
+    }
+  },
+  {
+    "id": "creme_avela_ritter",
+    "fotos": [
+      "creme_avela_ritter.jpg",
+      "creme_avela_ritter_2.jpg",
+      "creme_avela_ritter_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "pasta de avelã",
+      "marca": "CREMILÁ",
+      "ingredientes": [
+        "açúcar",
+        "óleo de canola",
+        "cacau em pó",
+        "pasta de avelã",
+        "leite em pó desnatado",
+        "soro de leite em pó",
+        "gordura vegetal",
+        "emulsificantes lecitina e poliglicerol polirricinoleato",
+        "ésteres de poliglicerol com ácido ricinoléico interesterificado",
+        "aromatizante"
+      ],
+      "alergicos_contem": [
+        "leite",
+        "soja"
+      ],
+      "alergicos_pode_conter": [
+        "trigo",
+        "aveia",
+        "amendoim",
+        "amêndoa",
+        "castanha-de-caju",
+        "castanha-do-pará",
+        "peças e pistache"
+      ],
+      "gluten": "não contém",
+      "lactose": "contém",
+      "alto_em": [
+        "açúcar adicionado"
+      ],
+      "validade": "08/08/2027",
+      "lote": "26127",
+      "conteudo_liquido": "550 g",
+      "porcao": "20 g (1 colher de sopa)",
+      "energia_kcal_porcao": 106.0
+    }
+  },
+  {
+    "id": "margarina_becel",
+    "fotos": [
+      "margarina_becel.jpg",
+      "margarina_becel_2.jpg",
+      "margarina_becel_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "margarina",
+      "marca": "Becel",
+      "ingredientes": [],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": null,
+      "lactose": "zero lactose",
+      "alto_em": [],
+      "validade": "26/10/2026",
+      "lote": "3396113",
+      "conteudo_liquido": "500 g",
+      "porcao": "10 g (1 Colher de sopa)",
+      "energia_kcal_porcao": 32.0
+    }
+  },
+  {
+    "id": "mentos",
+    "fotos": [
+      "mentos.jpg",
+      "mentos_2.jpg",
+      "mentos_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "goma de mascar",
+      "marca": "mentos",
+      "ingredientes": [
+        "goma base",
+        "maltodextrina",
+        "óleo de canola",
+        "palma e palmiste",
+        "ácido graxo de potássio",
+        "umectante",
+        "glicerol",
+        "aspartame e acesulfame de potássio",
+        "aroma de malta",
+        "borbulhas de goma",
+        "dextrina",
+        "borracha de coco hidrogenada",
+        "edulcorantes",
+        "amido",
+        "xarope de milho",
+        "emulsificantes",
+        "ésteres graxos de sacarose e lecitinas",
+        "corantes",
+        "dióxido de titânio",
+        "caramelo",
+        "antioxidante bht e corantes azul brilhante fcf e curcumina"
+      ],
+      "alergicos_contem": [
+        "soja"
+      ],
+      "alergicos_pode_conter": [
+        "leite"
+      ],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "10/2026",
+      "lote": "25",
+      "conteudo_liquido": "56 g",
+      "porcao": "3 g (1 ½ unidades)",
+      "energia_kcal_porcao": 22.0
+    }
+  },
+  {
+    "id": "mignoneto_sadia",
+    "fotos": [
+      "mignoneto_sadia.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "MIGNONETO FILÉ MIGNON SUÍNO",
+      "marca": "Sadia",
+      "ingredientes": [
+        "filé mignon suíno",
+        "água",
+        "sal",
+        "amido de milho",
+        "amido modificado",
+        "proteína de soja",
+        "cloreto de sódio",
+        "carragenina",
+        "antioxidante eritorbato de sódio",
+        "conservador nitrito de sódio",
+        "caramelo",
+        "corante caramelo IV",
+        "caramelo amoníaco",
+        "caramelo sulfito",
+        "caramelo sulfito amoníaco",
+        "caramelo amoníaco sulfito",
+        "caramelo sulfito amoníaco",
+        "caramelo amoníaco",
+        "caramelo sulfito",
+        "caramelo amoníaco sulfito",
+        "caramelo sulfito amoníaco",
+        "caramelo amoníaco",
+        "caramelo sulfito",
+        "caramelo amoníaco sulfito",
+        "caramelo sulfito amoníaco"
+      ],
+      "alergicos_contem": [
+        "soja"
+      ],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "03/01/2027",
+      "lote": "271002",
+      "conteudo_liquido": "180 g",
+      "porcao": "40 g (3 fatias)",
+      "energia_kcal_porcao": 127.0
+    }
+  },
+  {
+    "id": "nescau",
+    "fotos": [
+      "nescau.jpg",
+      "nescau_2.jpg",
+      "nescau_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Nescau",
+      "marca": "Nescau",
+      "ingredientes": [
+        "AÇÚCAR",
+        "CACAU EM PÓ",
+        "POLIDEXTROSE",
+        "MINERAIS (CÁLCIO (CARBONATO DE CÁLCIO E FERRO (FUMARATO FERROSO)), SORO DE LEITE EM PÓ, VITAMINAS (VITAMINA A (ACETATO DE RETINOL), VITAMINA B1 (NICO TINAMIDA), VITAMINA B2 (RIBOFLAVINA), VITAMINA B3 (NICOTINAMIDA), VITAMINA B6 (PIRIDOXINA), VITAMINA B12 (CIANOCOBAMINA), EMULSIFICANTE (LECITINA DE SOJA) E ANTIOXIDANTE (ALFA-TOCOFEROL)"
+      ],
+      "alergicos_contem": [
+        "DERIVADOS DE LEITE E SOJA"
+      ],
+      "alergicos_pode_conter": [
+        "TRIGO",
+        "AVEIA E CEBOLA"
+      ],
+      "gluten": "contém",
+      "lactose": "contém",
+      "alto_em": [],
+      "validade": "01/03/2027",
+      "lote": "6090121021",
+      "conteudo_liquido": "350 g",
+      "porcao": "20 g (2 colheres de sopa)",
+      "energia_kcal_porcao": 76.0
+    }
+  },
+  {
+    "id": "sal_moido_fritz_frida",
+    "fotos": [
+      "sal_moido_fritz_frida.jpg",
+      "sal_moido_fritz_frida_2.jpg",
+      "sal_moido_fritz_frida_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "SAL MOÍDO",
+      "marca": "Fritz & Frida",
+      "ingredientes": [
+        "Cloreto de sódio",
+        "iodato de potássio",
+        "ferrocianeto de sódio"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "24/07/2027",
+      "lote": "90205",
+      "conteudo_liquido": "1 kg",
+      "porcao": "1 g (1/4 colher de chá)",
+      "energia_kcal_porcao": null
+    }
+  },
+  {
+    "id": "sal_parrilla",
+    "fotos": [
+      "sal_parrilla.jpg",
+      "sal_parrilla_2.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Sal Parrilla Uruguaio Churrasco",
+      "marca": "Extremo Sabor",
+      "ingredientes": [
+        "sal granulado parrilla"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "15/05/2026",
+      "lote": "L139",
+      "conteudo_liquido": "750g",
+      "porcao": "1g (1/4 colher de chá)",
+      "energia_kcal_porcao": 0.0
+    }
+  },
+  {
+    "id": "shoyu_sakura",
+    "fotos": [
+      "shoyu_sakura.jpg",
+      "shoyu_sakura_2.jpg",
+      "shoyu_sakura_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Shoyu Molho de Soja / Salsa de Soja Tradicional",
+      "marca": "Sakura",
+      "ingredientes": [
+        "água",
+        "sal",
+        "soja",
+        "milho",
+        "açúcar",
+        "corante caramelo II",
+        "realçador de sabor glutamato monossódico",
+        "conservador sorbato de potássio"
+      ],
+      "alergicos_contem": [
+        "soja"
+      ],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "04/2027",
+      "lote": "L01",
+      "conteudo_liquido": "150 ml",
+      "porcao": null,
+      "energia_kcal_porcao": null
+    }
+  },
+  {
+    "id": "tapioca_cordeiro",
+    "fotos": [
+      "tapioca_cordeiro.jpg",
+      "tapioca_cordeiro_2.jpg",
+      "tapioca_cordeiro_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Tapioca Massa Pronta",
+      "marca": "Cordeiro",
+      "ingredientes": [
+        "fécula de mandioca",
+        "água",
+        "sal",
+        "acidulante: ácido cítrico"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "02/03/2027",
+      "lote": "869 OP4",
+      "conteudo_liquido": "50 g",
+      "porcao": "50 g (1/2 xícara de chá)",
+      "energia_kcal_porcao": 102.0
+    }
+  }
+]

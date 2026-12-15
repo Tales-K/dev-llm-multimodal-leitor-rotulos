@@ -17,3 +17,6 @@ th { background: #eee; }
 code { font-family: "Liberation Mono", monospace; font-size: 9pt; }
 a { color: #0b4f8a; }
 .tela-pequena img { max-width: 75%; }
+body { counter-reset: figura; }
+figure { counter-increment: figura; break-inside: avoid; }
+figcaption::before { content: "Figura " counter(figura) ". "; }

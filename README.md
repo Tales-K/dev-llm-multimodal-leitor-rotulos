@@ -33,9 +33,21 @@ O modelo é o `qwen/qwen3.8-27b` no Groq, com visão. A transcrição de voz usa
    python avaliacao/avaliar_rotulos.py
    ```
 
+   A avaliação chama o modelo uma vez por produto e por configuração. No plano gratuito do Groq a cota diária do modelo com visão acaba antes do fim; para rodar uma configuração só, use `--config v2-1024`. O resultado fica em `avaliacao/resultados/resumo.md`.
+
 ## Telas
 
-TELAS_AQUI
+Leitura de uma margarina a partir de três fotos, com o aviso de produto vencido:
+
+![Leitura com aviso de vencimento](relatorio/telas/leitura.png)
+
+Pergunta sobre o produto lido:
+
+![Conversa sobre o rótulo](relatorio/telas/conversa.png)
+
+Erro tratado quando a leitura é pedida sem foto:
+
+![Erro sem foto](relatorio/telas/erro_sem_foto.png)
 
 ## Arquivos do leitor de rótulos
 
@@ -44,12 +56,13 @@ TELAS_AQUI
 | `app/leitor_rotulos.py` | Interface em Gradio: envio das fotos, campos lidos, avisos, conversa e custo |
 | `src/rotulos.py` | Lê o rótulo (`ler_rotulo`) e responde perguntas sobre ele (`perguntar`), com memória completa |
 | `src/esquemas.py` | Classe `Rotulo` (Pydantic) e a normalização da validade |
+| `src/rotulos.py` (`ler_rotulo_ocr`) | Alternativa avaliada: OCR local (RapidOCR) e modelo só de texto |
 | `src/validacao.py` | `conferir_rotulo`: validade, alergênicos e glúten contraditórios |
 | `prompts/rotulo_v1.md`, `prompts/rotulo_v2.md` | Prompts de leitura versionados; o cabeçalho da v2 diz o que mudou |
 | `prompts/rotulo_conversa_v1.md` | Prompt da conversa sobre o rótulo |
 | `dados/rotulos/` | Fotos de rótulos tiradas por nós, sem dados pessoais |
 | `avaliacao/casos.json` | Conjunto de teste: fotos e campos esperados, conferidos na embalagem |
-| `avaliacao/avaliar_rotulos.py` | Mede acerto por campo, tokens, latência e custo de cada versão do prompt |
+| `avaliacao/avaliar_rotulos.py` | Mede acerto por campo, tokens, latência e custo de cada configuração, inclusive a alternativa com OCR local e `gpt-oss-120b` |
 | `testes/test_validacao_rotulo.py` | Testes das regras, sem chamar o modelo |
 | `relatorio/` | Relatório do trabalho, diagrama da arquitetura e prints das telas |
 | `REGISTRO_IA.md` | Registro do uso de assistentes de IA |

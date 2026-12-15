@@ -1,0 +1,388 @@
+[
+  {
+    "id": "mentos",
+    "fotos": [
+      "mentos.jpg",
+      "mentos_2.jpg",
+      "mentos_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Pure Fresh",
+      "marca": "Mentos",
+      "ingredientes": [
+        "goma base",
+        "maltodextrina",
+        "óleo de canola",
+        "amido",
+        "dextrina",
+        "gordura de coco hidrogenada",
+        "maltitol",
+        "sorbitol",
+        "xilitol",
+        "aspartame",
+        "glicerol",
+        "goma xantana",
+        "lecitinas",
+        "cera de carnaúba",
+        "curcumina"
+      ],
+      "alergicos_contem": [
+        "soja"
+      ],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "10/2028",
+      "porcao": "3 g",
+      "energia_kcal_porcao": 5
+    }
+  },
+  {
+    "id": "shoyu_sakura",
+    "fotos": [
+      "shoyu_sakura.jpg",
+      "shoyu_sakura_2.jpg",
+      "shoyu_sakura_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Shoyu",
+      "marca": "Sakura",
+      "ingredientes": [
+        "água",
+        "sal",
+        "soja",
+        "milho",
+        "açúcar",
+        "corante caramelo",
+        "glutamato monossódico",
+        "sorbato de potássio"
+      ],
+      "alergicos_contem": [
+        "soja"
+      ],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "04/2027",
+      "conteudo_liquido": "150 ml",
+      "energia_kcal_porcao": null
+    }
+  },
+  {
+    "id": "creme_avela_ritter",
+    "fotos": [
+      "creme_avela_ritter.jpg",
+      "creme_avela_ritter_2.jpg",
+      "creme_avela_ritter_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Creme de avelã",
+      "marca": "Ritter",
+      "ingredientes": [
+        "açúcar",
+        "óleo de canola",
+        "cacau em pó",
+        "pasta de avelã",
+        "leite em pó desnatado",
+        "soro de leite em pó",
+        "gordura vegetal",
+        "lecitina",
+        "poliglicerol",
+        "aromatizante"
+      ],
+      "alergicos_contem": [
+        "avelã",
+        "leite",
+        "soja"
+      ],
+      "alergicos_pode_conter": [
+        "trigo",
+        "aveia",
+        "amendoim",
+        "amêndoa",
+        "castanha-de-caju",
+        "castanha-do-pará",
+        "pecãs",
+        "pistache"
+      ],
+      "gluten": "contém",
+      "lactose": "contém",
+      "alto_em": [
+        "açúcar adicionado"
+      ],
+      "validade": "08/08/2027",
+      "lote": "26127",
+      "conteudo_liquido": "550 g",
+      "porcao": "20 g",
+      "energia_kcal_porcao": 106
+    }
+  },
+  {
+    "id": "batata_palha_crispa",
+    "fotos": [
+      "batata_palha_crispa.jpg",
+      "batata_palha_crispa_2.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Batata palha",
+      "marca": "Crispa",
+      "ingredientes": [
+        "batata",
+        "gordura de palma",
+        "sal"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [
+        "gordura saturada"
+      ],
+      "validade": null,
+      "porcao": "25 g",
+      "energia_kcal_porcao": 141
+    }
+  },
+  {
+    "id": "sal_parrilla",
+    "fotos": [
+      "sal_parrilla.jpg",
+      "sal_parrilla_2.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Sal parrilla",
+      "marca": "Extremo Sabor",
+      "ingredientes": [
+        "sal granulado parrilla"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "15/05/2026",
+      "lote": "139",
+      "conteudo_liquido": "750 g",
+      "porcao": "1 g"
+    }
+  },
+  {
+    "id": "tapioca_cordeiro",
+    "fotos": [
+      "tapioca_cordeiro.jpg",
+      "tapioca_cordeiro_2.jpg",
+      "tapioca_cordeiro_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Tapioca",
+      "marca": "Cordeiro",
+      "ingredientes": [
+        "fécula de mandioca",
+        "água",
+        "sal",
+        "ácido cítrico"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "02/03/2027",
+      "lote": "869",
+      "porcao": "50 g",
+      "energia_kcal_porcao": 102
+    }
+  },
+  {
+    "id": "sal_moido_fritz_frida",
+    "fotos": [
+      "sal_moido_fritz_frida.jpg",
+      "sal_moido_fritz_frida_2.jpg",
+      "sal_moido_fritz_frida_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Sal moído",
+      "marca": "Fritz & Frida",
+      "ingredientes": [
+        "cloreto de sódio",
+        "iodato de potássio",
+        "ferrocianeto de sódio"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "24/07/2027",
+      "lote": "90205",
+      "conteudo_liquido": "1 kg",
+      "porcao": "1 g"
+    }
+  },
+  {
+    "id": "nescau",
+    "fotos": [
+      "nescau.jpg",
+      "nescau_2.jpg",
+      "nescau_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Nescau",
+      "ingredientes": [
+        "açúcar",
+        "cacau em pó",
+        "maltodextrina",
+        "carbonato de cálcio",
+        "fumarato ferroso",
+        "soro de leite em pó",
+        "lecitina",
+        "aromatizante"
+      ],
+      "alergicos_contem": [
+        "leite",
+        "soja"
+      ],
+      "alergicos_pode_conter": [
+        "trigo",
+        "aveia",
+        "cevada"
+      ],
+      "gluten": "contém",
+      "lactose": "contém",
+      "alto_em": [],
+      "validade": "01/03/2027",
+      "lote": "6090121021",
+      "conteudo_liquido": "350 g",
+      "porcao": "20 g",
+      "energia_kcal_porcao": 76
+    }
+  },
+  {
+    "id": "carb_up_gel",
+    "fotos": [
+      "carb_up_gel.jpg",
+      "carb_up_gel_2.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Carb Up",
+      "marca": "Probiótica",
+      "ingredientes": [
+        "maltodextrina",
+        "água purificada",
+        "taurina",
+        "glucoronolactona",
+        "cafeína",
+        "nicotinamida",
+        "inositol",
+        "pantotenato de cálcio",
+        "amido de milho ceroso",
+        "citrato monossódico",
+        "ácido fosfórico",
+        "sorbato de potássio",
+        "benzoato de sódio",
+        "sucralose"
+      ],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "lote": "26087SA",
+      "conteudo_liquido": "30 g",
+      "porcao": "30 g",
+      "energia_kcal_porcao": 72
+    }
+  },
+  {
+    "id": "mignoneto_sadia",
+    "fotos": [
+      "mignoneto_sadia.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Mignoneto",
+      "marca": "Sadia",
+      "ingredientes": [
+        "filé mignon suíno",
+        "água",
+        "proteína de soja",
+        "amido",
+        "sal",
+        "açúcar",
+        "difosfato",
+        "carragena",
+        "isoascorbato de sódio",
+        "carmim de cochonilha",
+        "nitrito de sódio",
+        "aromas naturais"
+      ],
+      "alergicos_contem": [
+        "soja"
+      ],
+      "alergicos_pode_conter": [],
+      "gluten": "não contém",
+      "lactose": null,
+      "alto_em": [],
+      "validade": "03/01/2027",
+      "lote": "271002",
+      "conteudo_liquido": "180 g",
+      "porcao": "40 g",
+      "energia_kcal_porcao": 37
+    }
+  },
+  {
+    "id": "coca_cola_zero",
+    "fotos": [
+      "coca_cola_zero.jpg",
+      "coca_cola_zero_2.jpg",
+      "coca_cola_zero_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "produto": "Coca-Cola Zero",
+      "marca": "Coca-Cola",
+      "ingredientes": [],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": null,
+      "lactose": null,
+      "alto_em": [],
+      "validade": "28/12/2026",
+      "porcao": "200 ml",
+      "energia_kcal_porcao": 0
+    }
+  },
+  {
+    "id": "margarina_becel",
+    "fotos": [
+      "margarina_becel.jpg",
+      "margarina_becel_2.jpg",
+      "margarina_becel_3.jpg"
+    ],
+    "esperado": {
+      "eh_rotulo": true,
+      "marca": "Becel",
+      "ingredientes": [],
+      "alergicos_contem": [],
+      "alergicos_pode_conter": [],
+      "gluten": null,
+      "lactose": "zero lactose",
+      "alto_em": [],
+      "validade": "26/10/2026",
+      "conteudo_liquido": "500 g",
+      "porcao": "10 g",
+      "energia_kcal_porcao": 32
+    }
+  }
+]

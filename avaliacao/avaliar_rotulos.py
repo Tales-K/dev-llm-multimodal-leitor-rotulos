@@ -10,7 +10,9 @@ Como rodar, a partir da raiz do projeto:
     python avaliacao/avaliar_rotulos.py              # roda todas as configurações
     python avaliacao/avaliar_rotulos.py --rascunho   # lê as fotos com a v2 e grava avaliacao/casos_rascunho.json,
                                                      # para servir de ponto de partida do gabarito (corrigir à mão!)
-Saídas: avaliacao/resultados/detalhe.csv (caso a caso) e avaliacao/resultados/resumo.md (tabela por configuração).
+    python avaliacao/avaliar_rotulos.py --config v2-1024            # só uma configuração
+    python avaliacao/avaliar_rotulos.py --so-resumo --excluir a,b   # refaz o resumo sem chamar o modelo
+Saídas: avaliacao/resultados/detalhe_<config>.csv (caso a caso) e avaliacao/resultados/resumo.md (tabela por configuração).
 """
 import argparse
 import csv
@@ -69,7 +71,15 @@ def cobertura(lido, esperado, minimo=0.8):
     return sum(norm(e) in texto for e in esperado) / len(esperado) >= minimo
 
 
+def quantidade(texto):
+    """'3 g (1 ½ unidades)' -> '3g': a porção é comparada pela quantidade e pela unidade, sem a medida caseira."""
+    m = re.match(r"\s*([\d.,]+)\s*(kg|g|ml|l)\b", str(texto).lower())
+    return m and m.group(1).replace(",", ".") + m.group(2)
+
+
 def acertou(campo, lido, esperado):
+    if campo == "porcao" and lido is not None and esperado is not None:
+        return quantidade(lido) == quantidade(esperado) and quantidade(lido) is not None
     if campo == "ingredientes":
         return cobertura(lido, esperado)
     if campo in ("alergicos_contem", "alergicos_pode_conter", "alto_em"):
@@ -142,19 +152,30 @@ def resumir(linhas, casos):
 
 
 def rascunho(casos_fotos):
-    """Lê cada foto com a v2 e grava o resultado como gabarito provisório, para ser corrigido à mão."""
-    saida = []
+    """Lê cada foto com a v2 e grava o resultado como gabarito provisório, para ser corrigido à mão.
+
+    Grava a cada produto e pula os que já estão no arquivo: se a execução parar no meio, basta rodar de novo.
+    """
+    arquivo = PASTA / "casos_rascunho.json"
+    saida = json.loads(arquivo.read_text(encoding="utf-8")) if arquivo.exists() else []
+    feitos = {c["id"] for c in saida}
     for caso in casos_fotos:
+        if caso["id"] in feitos:
+            continue
         rotulo, _, _ = ler_rotulo([str(FOTOS / f) for f in caso["fotos"]], etiqueta="aval-rascunho")
         saida.append({"id": caso["id"], "fotos": caso["fotos"], "esperado": rotulo.model_dump()})
-        print("lido:", caso["id"])
-    (PASTA / "casos_rascunho.json").write_text(json.dumps(saida, ensure_ascii=False, indent=2), encoding="utf-8")
+        arquivo.write_text(json.dumps(saida, ensure_ascii=False, indent=2), encoding="utf-8")
+        print("lido:", caso["id"], flush=True)
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--rascunho", action="store_true", help="gera casos_rascunho.json a partir das fotos")
     ap.add_argument("--config", help="roda só uma configuração (ex.: v2-1024)")
+    ap.add_argument("--so-resumo", action="store_true", help="só refaz resumo.md com os CSVs já gravados")
+    ap.add_argument("--casos", help="refaz só estes casos (ids separados por vírgula) e troca as linhas no CSV")
+    ap.add_argument("--excluir", default="", help="casos (ids separados por vírgula) deixados fora do resumo, "
+                                                   "ex.: leituras perdidas por limite de cota do provedor")
     args = ap.parse_args()
     if args.rascunho:
         fotos = sorted(p.name for p in FOTOS.iterdir() if p.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"))
@@ -164,15 +185,38 @@ if __name__ == "__main__":
         rascunho([{"id": produto, "fotos": lista} for produto, lista in grupos.items()])
         sys.exit()
     casos = json.loads((PASTA / "casos.json").read_text(encoding="utf-8"))
-    linhas = []
-    for nome, versao, lado in CONFIGS:
-        if not args.config or args.config == nome:
-            linhas += avaliar(casos, nome, versao, lado)
     SAIDA.mkdir(exist_ok=True)
-    with open(SAIDA / "detalhe.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(linhas[0]))
-        w.writeheader()
-        w.writerows(linhas)
+    for nome, versao, lado in CONFIGS:      # cada configuração grava o próprio CSV: uma falha não perde as outras
+        if (not args.config or args.config == nome) and not args.so_resumo:
+            arquivo = SAIDA / f"detalhe_{nome}.csv"
+            if args.casos:                   # ex.: refazer casos que falharam por limite de cota do provedor
+                ids = set(args.casos.split(","))
+                linhas = [l for l in csv.DictReader(open(arquivo, encoding="utf-8")) if l["caso"] not in ids]
+                linhas += avaliar([c for c in casos if c["id"] in ids], nome, versao, lado)
+            else:
+                linhas = avaliar(casos, nome, versao, lado)
+            with open(arquivo, "w", newline="", encoding="utf-8") as f:
+                w = csv.DictWriter(f, fieldnames=list(linhas[0]))
+                w.writeheader()
+                w.writerows(linhas)
+    linhas = []                              # o resumo junta todas as configurações já avaliadas
+    excluidos = set(filter(None, args.excluir.split(",")))
+    casos = [c for c in casos if c["id"] not in excluidos]
+    for nome, _, _ in CONFIGS:
+        arquivo = SAIDA / f"detalhe_{nome}.csv"
+        if arquivo.exists():
+            for l in csv.DictReader(open(arquivo, encoding="utf-8")):
+                if l["caso"] in excluidos:
+                    continue
+                try:                         # recalcula o acerto: todas as configurações com o mesmo critério
+                    l["acerto"] = int(acertou(l["campo"], json.loads(l["lido"]), json.loads(l["esperado"])))
+                except json.JSONDecodeError:  # leitura que falhou: no lugar do valor está o nome do erro
+                    l["acerto"] = 0
+                l.update(acerto=int(l["acerto"]), tok_entrada=int(l["tok_entrada"]), tok_saida=int(l["tok_saida"]),
+                         latencia_s=float(l["latencia_s"]), custo_usd=float(l["custo_usd"]))
+                linhas.append(l)
     tabela = resumir(linhas, casos)
-    (SAIDA / "resumo.md").write_text(f"# Resultado da avaliação ({len(casos)} casos)\n\n{tabela}\n", encoding="utf-8")
+    nota = f"\nFora do resumo: {', '.join(sorted(excluidos))}.\n" if excluidos else ""
+    (SAIDA / "resumo.md").write_text(f"# Resultado da avaliação ({len(casos)} casos)\n{nota}\n{tabela}\n",
+                                     encoding="utf-8")
     print("\n" + tabela)
