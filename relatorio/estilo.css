@@ -20,3 +20,5 @@ a { color: #0b4f8a; }
 body { counter-reset: figura; }
 figure { counter-increment: figura; break-inside: avoid; }
 figcaption::before { content: "Figura " counter(figura) ". "; }
+h1, h2 { break-after: avoid; } table { break-inside: avoid; }
+.bloco { break-inside: avoid; }
