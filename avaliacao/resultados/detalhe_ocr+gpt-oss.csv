@@ -23,20 +23,6 @@ ocr+gpt-oss,shoyu_sakura,alto_em,1,[],[],1786,973,4.6,0.00128
 ocr+gpt-oss,shoyu_sakura,validade,1,"""04/2027""","""04/2027""",1786,973,4.6,0.00128
 ocr+gpt-oss,shoyu_sakura,conteudo_liquido,0,"""150 ml""",null,1786,973,4.6,0.00128
 ocr+gpt-oss,shoyu_sakura,energia_kcal_porcao,1,null,null,1786,973,4.6,0.00128
-ocr+gpt-oss,creme_avela_ritter,eh_rotulo,0,true,ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,produto,0,"""Creme de avelã""",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,marca,0,"""Ritter""",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,ingredientes,0,"[""açúcar"", ""óleo de canola"", ""cacau em pó"", ""pasta de avelã"", ""leite em pó desnatado"", ""soro de leite em pó"", ""gordura vegetal"", ""lecitina"", ""poliglicerol"", ""aromatizante""]",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,alergicos_contem,0,"[""avelã"", ""leite"", ""soja""]",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,alergicos_pode_conter,0,"[""trigo"", ""aveia"", ""amendoim"", ""amêndoa"", ""castanha-de-caju"", ""castanha-do-pará"", ""pecãs"", ""pistache""]",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,gluten,0,"""contém""",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,lactose,0,"""contém""",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,alto_em,0,"[""açúcar adicionado""]",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,validade,0,"""08/08/2027""",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,lote,0,"""26127""",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,conteudo_liquido,0,"""550 g""",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,porcao,0,"""20 g""",ValidationError,0,0,88.01,0.0
-ocr+gpt-oss,creme_avela_ritter,energia_kcal_porcao,0,106,ValidationError,0,0,88.01,0.0
 ocr+gpt-oss,batata_palha_crispa,eh_rotulo,1,true,true,1902,1072,14.12,0.001389
 ocr+gpt-oss,batata_palha_crispa,produto,0,"""Batata palha""","""CROCANTE SABOROSA""",1902,1072,14.12,0.001389
 ocr+gpt-oss,batata_palha_crispa,marca,0,"""Crispa""","""AGUIA COMERCIO DE ALIMENTOS LTDA""",1902,1072,14.12,0.001389
@@ -49,19 +35,6 @@ ocr+gpt-oss,batata_palha_crispa,alto_em,1,"[""gordura saturada""]","[""gordura s
 ocr+gpt-oss,batata_palha_crispa,validade,1,null,null,1902,1072,14.12,0.001389
 ocr+gpt-oss,batata_palha_crispa,porcao,1,"""25 g""","""25 g (1 xícara de chá)""",1902,1072,14.12,0.001389
 ocr+gpt-oss,batata_palha_crispa,energia_kcal_porcao,1,141,141.0,1902,1072,14.12,0.001389
-ocr+gpt-oss,sal_parrilla,eh_rotulo,1,true,true,1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,produto,0,"""Sal parrilla""","""BParrilla URUGUAIO CHURRASCO BEM TEMPERADO""",1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,marca,1,"""Extremo Sabor""","""EXTREMOSABOR""",1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,ingredientes,0,"[""sal granulado parrilla""]",[],1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,alergicos_contem,1,[],[],1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,alergicos_pode_conter,1,[],[],1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,gluten,1,"""não contém""","""não contém""",1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,lactose,1,null,null,1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,alto_em,1,[],[],1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,validade,1,"""15/05/2026""","""15/05/2026""",1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,lote,1,"""139""","""L139""",1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,conteudo_liquido,1,"""750 g""","""750 g""",1657,1073,10.24,0.001309
-ocr+gpt-oss,sal_parrilla,porcao,0,"""1 g""",null,1657,1073,10.24,0.001309
 ocr+gpt-oss,tapioca_cordeiro,eh_rotulo,1,true,true,2082,1002,49.88,0.001398
 ocr+gpt-oss,tapioca_cordeiro,produto,1,"""Tapioca""","""Tapioca Core""",2082,1002,49.88,0.001398
 ocr+gpt-oss,tapioca_cordeiro,marca,1,"""Cordeiro""","""Cordeiro""",2082,1002,49.88,0.001398

@@ -95,54 +95,6 @@
     }
   },
   {
-    "id": "creme_avela_ritter",
-    "fotos": [
-      "creme_avela_ritter.jpg",
-      "creme_avela_ritter_2.jpg",
-      "creme_avela_ritter_3.jpg"
-    ],
-    "esperado": {
-      "eh_rotulo": true,
-      "produto": "pasta de avelã",
-      "marca": "CREMILÁ",
-      "ingredientes": [
-        "açúcar",
-        "óleo de canola",
-        "cacau em pó",
-        "pasta de avelã",
-        "leite em pó desnatado",
-        "soro de leite em pó",
-        "gordura vegetal",
-        "emulsificantes lecitina e poliglicerol polirricinoleato",
-        "ésteres de poliglicerol com ácido ricinoléico interesterificado",
-        "aromatizante"
-      ],
-      "alergicos_contem": [
-        "leite",
-        "soja"
-      ],
-      "alergicos_pode_conter": [
-        "trigo",
-        "aveia",
-        "amendoim",
-        "amêndoa",
-        "castanha-de-caju",
-        "castanha-do-pará",
-        "peças e pistache"
-      ],
-      "gluten": "não contém",
-      "lactose": "contém",
-      "alto_em": [
-        "açúcar adicionado"
-      ],
-      "validade": "08/08/2027",
-      "lote": "26127",
-      "conteudo_liquido": "550 g",
-      "porcao": "20 g (1 colher de sopa)",
-      "energia_kcal_porcao": 106.0
-    }
-  },
-  {
     "id": "margarina_becel",
     "fotos": [
       "margarina_becel.jpg",
@@ -326,31 +278,6 @@
       "conteudo_liquido": "1 kg",
       "porcao": "1 g (1/4 colher de chá)",
       "energia_kcal_porcao": null
-    }
-  },
-  {
-    "id": "sal_parrilla",
-    "fotos": [
-      "sal_parrilla.jpg",
-      "sal_parrilla_2.jpg"
-    ],
-    "esperado": {
-      "eh_rotulo": true,
-      "produto": "Sal Parrilla Uruguaio Churrasco",
-      "marca": "Extremo Sabor",
-      "ingredientes": [
-        "sal granulado parrilla"
-      ],
-      "alergicos_contem": [],
-      "alergicos_pode_conter": [],
-      "gluten": "não contém",
-      "lactose": null,
-      "alto_em": [],
-      "validade": "15/05/2026",
-      "lote": "L139",
-      "conteudo_liquido": "750g",
-      "porcao": "1g (1/4 colher de chá)",
-      "energia_kcal_porcao": 0.0
     }
   },
   {

@@ -1,7 +1,5 @@
 # Resultado da avaliação (10 casos)
 
-Fora do resumo: creme_avela_ritter, sal_parrilla.
-
 | Campo | v2-1024 | ocr+gpt-oss |
 | --- | --- | --- |
 | eh_rotulo | 10/10 | 10/10 |

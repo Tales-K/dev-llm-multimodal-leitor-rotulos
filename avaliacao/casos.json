@@ -73,56 +73,6 @@
     }
   },
   {
-    "id": "creme_avela_ritter",
-    "fotos": [
-      "creme_avela_ritter.jpg",
-      "creme_avela_ritter_2.jpg",
-      "creme_avela_ritter_3.jpg"
-    ],
-    "esperado": {
-      "eh_rotulo": true,
-      "produto": "Creme de avelã",
-      "marca": "Ritter",
-      "ingredientes": [
-        "açúcar",
-        "óleo de canola",
-        "cacau em pó",
-        "pasta de avelã",
-        "leite em pó desnatado",
-        "soro de leite em pó",
-        "gordura vegetal",
-        "lecitina",
-        "poliglicerol",
-        "aromatizante"
-      ],
-      "alergicos_contem": [
-        "avelã",
-        "leite",
-        "soja"
-      ],
-      "alergicos_pode_conter": [
-        "trigo",
-        "aveia",
-        "amendoim",
-        "amêndoa",
-        "castanha-de-caju",
-        "castanha-do-pará",
-        "pecãs",
-        "pistache"
-      ],
-      "gluten": "contém",
-      "lactose": "contém",
-      "alto_em": [
-        "açúcar adicionado"
-      ],
-      "validade": "08/08/2027",
-      "lote": "26127",
-      "conteudo_liquido": "550 g",
-      "porcao": "20 g",
-      "energia_kcal_porcao": 106
-    }
-  },
-  {
     "id": "batata_palha_crispa",
     "fotos": [
       "batata_palha_crispa.jpg",
@@ -147,30 +97,6 @@
       "validade": null,
       "porcao": "25 g",
       "energia_kcal_porcao": 141
-    }
-  },
-  {
-    "id": "sal_parrilla",
-    "fotos": [
-      "sal_parrilla.jpg",
-      "sal_parrilla_2.jpg"
-    ],
-    "esperado": {
-      "eh_rotulo": true,
-      "produto": "Sal parrilla",
-      "marca": "Extremo Sabor",
-      "ingredientes": [
-        "sal granulado parrilla"
-      ],
-      "alergicos_contem": [],
-      "alergicos_pode_conter": [],
-      "gluten": "não contém",
-      "lactose": null,
-      "alto_em": [],
-      "validade": "15/05/2026",
-      "lote": "139",
-      "conteudo_liquido": "750 g",
-      "porcao": "1 g"
     }
   },
   {

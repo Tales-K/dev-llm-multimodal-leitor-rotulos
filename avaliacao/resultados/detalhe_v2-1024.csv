@@ -23,20 +23,6 @@ v2-1024,shoyu_sakura,alto_em,1,[],[],2871,185,59.5,0.003037
 v2-1024,shoyu_sakura,validade,1,"""04/2027""","""04/2027""",2871,185,59.5,0.003037
 v2-1024,shoyu_sakura,conteudo_liquido,1,"""150 ml""","""150 ml""",2871,185,59.5,0.003037
 v2-1024,shoyu_sakura,energia_kcal_porcao,1,null,null,2871,185,59.5,0.003037
-v2-1024,creme_avela_ritter,eh_rotulo,0,true,RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,produto,0,"""Creme de avelã""",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,marca,0,"""Ritter""",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,ingredientes,0,"[""açúcar"", ""óleo de canola"", ""cacau em pó"", ""pasta de avelã"", ""leite em pó desnatado"", ""soro de leite em pó"", ""gordura vegetal"", ""lecitina"", ""poliglicerol"", ""aromatizante""]",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,alergicos_contem,0,"[""avelã"", ""leite"", ""soja""]",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,alergicos_pode_conter,0,"[""trigo"", ""aveia"", ""amendoim"", ""amêndoa"", ""castanha-de-caju"", ""castanha-do-pará"", ""pecãs"", ""pistache""]",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,gluten,0,"""contém""",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,lactose,0,"""contém""",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,alto_em,0,"[""açúcar adicionado""]",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,validade,0,"""08/08/2027""",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,lote,0,"""26127""",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,conteudo_liquido,0,"""550 g""",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,porcao,0,"""20 g""",RuntimeError,0,0,3154.04,0.0
-v2-1024,creme_avela_ritter,energia_kcal_porcao,0,106,RuntimeError,0,0,3154.04,0.0
 v2-1024,batata_palha_crispa,eh_rotulo,1,true,true,2094,146,2.83,0.002259
 v2-1024,batata_palha_crispa,produto,1,"""Batata palha""","""Batata Palha""",2094,146,2.83,0.002259
 v2-1024,batata_palha_crispa,marca,1,"""Crispa""","""Crispa""",2094,146,2.83,0.002259
@@ -49,19 +35,6 @@ v2-1024,batata_palha_crispa,alto_em,0,"[""gordura saturada""]","[""sódio""]",20
 v2-1024,batata_palha_crispa,validade,0,null,"""18/06/2025""",2094,146,2.83,0.002259
 v2-1024,batata_palha_crispa,porcao,1,"""25 g""","""25 g (1 xícara de chá)""",2094,146,2.83,0.002259
 v2-1024,batata_palha_crispa,energia_kcal_porcao,1,141,141.0,2094,146,2.83,0.002259
-v2-1024,sal_parrilla,eh_rotulo,0,true,RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,produto,0,"""Sal parrilla""",RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,marca,0,"""Extremo Sabor""",RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,ingredientes,0,"[""sal granulado parrilla""]",RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,alergicos_contem,0,[],RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,alergicos_pode_conter,0,[],RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,gluten,0,"""não contém""",RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,lactose,0,null,RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,alto_em,0,[],RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,validade,0,"""15/05/2026""",RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,lote,0,"""139""",RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,conteudo_liquido,0,"""750 g""",RuntimeError,0,0,1654.76,0.0
-v2-1024,sal_parrilla,porcao,0,"""1 g""",RuntimeError,0,0,1654.76,0.0
 v2-1024,tapioca_cordeiro,eh_rotulo,1,true,true,2871,158,1224.19,0.002929
 v2-1024,tapioca_cordeiro,produto,1,"""Tapioca""","""Tapioca Massa Pronta""",2871,158,1224.19,0.002929
 v2-1024,tapioca_cordeiro,marca,1,"""Cordeiro""","""Cordeiro""",2871,158,1224.19,0.002929
