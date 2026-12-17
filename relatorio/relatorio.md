@@ -138,9 +138,9 @@ Cada falha mostra uma mensagem em português: sem foto, formato não suportado, 
 
 # 7. Uso de IA
 
-Registramos cada uso de assistente de IA em `REGISTRO_IA.md`. Nas práticas usamos o GitHub Copilot CLI e, no trabalho, o Claude Code, um agente de terminal que lê e edita o projeto e roda comandos com a nossa permissão. Ele montou o leitor sobre o projeto das aulas, escreveu os testes das regras, propôs a alternativa com OCR e ajudou a conferir o gabarito.
+Registramos cada uso de assistente de IA em `REGISTRO_IA.md`. Nas práticas usamos o GitHub Copilot CLI e, no trabalho, o Claude Code, um agente de terminal que lê e edita o projeto e roda comandos com a nossa permissão. Ele montou o leitor sobre o projeto das aulas, escreveu os testes das regras e ajudou a conferir o gabarito.
 
-Num teste, o assistente percebeu que o modelo omitia ingredientes e alérgicos porque o esquema deixava essas listas opcionais (seção 3.4). O rascunho de gabarito gerado pelo Qwen errou 16 campos, como as validades do Mentos (10/2026 no lugar de 10/2028) e do refrigerante (28/01/2026 no lugar de 28/12/2026), e por isso conferimos o gabarito à mão. Recusamos a sugestão de completar o conjunto com fotos do Open Food Facts ou com rótulos gerados por script, porque o tema previa fotos nossas. Conferimos tudo o que o assistente produziu, e a responsabilidade pelo conteúdo é nossa.
+Num teste, o assistente percebeu que o modelo omitia ingredientes e alérgicos porque o esquema deixava essas listas opcionais (seção 3.4). O rascunho de gabarito gerado pelo Qwen errou 16 campos, como as validades do Mentos (10/2026 no lugar de 10/2028) e do refrigerante (28/01/2026 no lugar de 28/12/2026), e por isso conferimos o gabarito à mão. Conferimos tudo o que o assistente produziu, e a responsabilidade pelo conteúdo é nossa.
 
 # 8. Limitações e próximos passos
 
